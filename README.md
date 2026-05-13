@@ -1,7 +1,7 @@
 # can-bus-security
 Tesi sperimentale sulla sicurezza del protocollo CAN Bus in ambito automotive/embedded
 
-# 🚗 CAN Bus Security — Tesi Sperimentale
+#  CAN Bus Security — Tesi Sperimentale
 
 > 🔄 **Progetto in corso** — Repository aggiornato progressivamente durante lo sviluppo della tesi.
 
@@ -11,14 +11,14 @@ Materia di riferimento: Security di Rete
 
 ---
 
-## 🎯 Obiettivo
+## Obiettivo
 
 Analizzare le vulnerabilità del protocollo **CAN Bus** (Controller Area Network)  
 in ambito automotive ed embedded, con focus su vettori di attacco e possibili contromisure.
 
 ---
 
-## 🖥️ Ambiente di Test
+##  Ambiente di Test
 
 | Componente | Dettaglio |
 |---|---|
@@ -29,7 +29,7 @@ in ambito automotive ed embedded, con focus su vettori di attacco e possibili co
 
 ---
 
-## 📋 Stato Avanzamento
+##  Stato Avanzamento
 
 - [x] Configurazione Raspberry Pi con modulo CAN hardware
 - [x] Collegamento fisico e setup interfaccia CAN
@@ -42,7 +42,7 @@ in ambito automotive ed embedded, con focus su vettori di attacco e possibili co
 
 ---
 
-## 🔍 Perché il CAN Bus è rilevante per la sicurezza
+##  Perché il CAN Bus è rilevante per la sicurezza
 
 Il protocollo CAN Bus è stato progettato negli anni '80 per la comunicazione  
 tra componenti elettronici nei veicoli. Come ARP nelle reti IP, **non prevede  
@@ -51,13 +51,13 @@ inviare messaggi arbitrari, aprendo scenari di attacco reali su sistemi automoti
 
 ---
 
-## 🛠️ Tool e Tecnologie
+## 🛠️Tool e Tecnologie
 
 `Raspberry Pi` `Modulo CAN hardware` `can-utils` `Kali Linux` `Python`
 
 ---
 
-## 👤 Autore
+##  Autore
 
 **Domenico Rotella**  
 Laureando in Ingegneria Informatica — Curriculum Cybersecurity  
